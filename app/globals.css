@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-sand text-ink antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(47, 140, 255, 0.12), transparent 30%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.96), rgba(245, 248, 252, 1));
+}
+
+a {
+  @apply transition-colors duration-200;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-space {
+  @apply py-16 sm:py-20;
+}
+
+.card-surface {
+  @apply rounded-[28px] border border-white/70 bg-white/90 shadow-soft backdrop-blur;
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@keyframes partner-logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-partner-logo-scroll {
+  animation: partner-logo-scroll 34s linear infinite;
+}
+
+.animate-partner-logo-scroll:hover {
+  animation-play-state: paused;
+}
